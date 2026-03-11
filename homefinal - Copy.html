@@ -1,0 +1,475 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+* {box-sizing: border-box;}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #e9e9e9;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: #ff0000;
+  color: white;
+}
+
+.topnav .search-container {
+  float: right;
+}
+
+.topnav input[type=text] {
+  padding: 6px;
+  margin-top: 8px;
+  font-size: 17px;
+  border: none;
+}
+
+.topnav .search-container button {
+  float: right;
+  padding: 6px 10px;
+  margin-top: 8px;
+  margin-right: 16px;
+  background: #ddd;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+}
+
+.topnav .search-container button:hover {
+  background: #ccc;
+}
+.header {
+    overflow: hidden;
+    background-color: #efff3cf5;
+    padding: 20px 10px;
+  }
+  
+  .header a {
+    float: left;
+    color: black;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-size: 18px; 
+    line-height: 25px;
+    border-radius: 4px;
+  }
+  
+  .header a.logo {
+    font-size: 25px;
+    font-weight: bold;
+  }
+
+@media screen and (max-width: 600px) {
+  .topnav .search-container {
+    float: none;
+  }
+  .topnav a, .topnav input[type=text], .topnav .search-container button {
+    float: none;
+    display: block;
+    text-align: left;
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+  }
+  .topnav input[type=text] {
+    border: 1px solid #ccc;  
+  }
+}
+.slideshow-container img {
+  width: 460px;
+  height: 320px;
+  display: none;
+}
+.slideshow-container img.active {
+  display: block;
+</style>
+</head>
+<body>
+    <div class="header">
+        <a href="#default" class="logo"><img src="logo1.jpg" width="80" height="80" > </a>
+<div class="topnav">
+  <a class="active" href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <div class="search-container">
+    <form action="/action_page.php">
+      <input type="text" placeholder="Search.." name="search">
+      <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+  </div>
+</div>
+    </div>
+</body>
+</html>
+
+<style>
+body {
+  background-image: url('https://cdn.dribbble.com/users/5843340/screenshots/15406621/media/6d7e32f7ad2512e90f820a50b7e72d66.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-size: 100% 100%;
+}
+</style>
+</head>
+<style>
+.center {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 300%;
+}
+</style>
+<style>
+  .slideshow {
+    position: relative;
+    width: 400px;  /* Adjust slideshow width */
+    height: 300px;  /* Adjust slideshow height */
+    margin: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: slideShow 12s infinite;
+}
+
+/* Control the display timing of each image */
+.slideshow img:nth-child(1) { animation-delay: 0s; }
+.slideshow img:nth-child(2) { animation-delay: 4s; }
+.slideshow img:nth-child(3) { animation-delay: 8s; }
+
+/* Keyframe Animation */
+@keyframes slideShow {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+    100% { opacity: 0; }
+   }
+</style>
+<style>
+  .center {
+      text-align:left;
+  }
+</style>
+</head>
+<body>
+  <div class="center">
+  <video width="460" height="320" controls>
+    <source src="intro1.mp4" type="video/mp4">
+  </video>
+  </div>
+</body>
+<body>
+  <div class="slideshow">
+    <img src="https://c4.wallpaperflare.com/wallpaper/97/355/812/food-india-indian-wallpaper-preview.jpg">
+    <img src="https://images7.alphacoders.com/368/368875.jpg">
+    <img src="https://wallpapercave.com/wp/wp3108352.jpg">
+    <img src="https://images.cnbctv18.com/uploads/2024/08/ultraprocessed-junk-food-1-2024-08-e0112e1e34e5aad8f36f54688d22938d.jpg">
+    <img src="https://w0.peakpx.com/wallpaper/805/956/HD-wallpaper-food-delicious-food-food-holidays-indian-indian-food-pav-bhaji-spicy-food-street-food-thumbnail.jpg">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9iaQr7PYT_Ge3c5ON9dD3Jlqua7T3aJSl8w&s">
+  </div>
+</body>
+  
+
+    <section>
+        <h1 style="color:rgb(240, 51, 146);">Here are some restaurants</h1>
+        <h3>1)AUNTY BIRYANI</h3>
+        <a href="auntyfinal.html"> 
+            <img src="https://i.pinimg.com/736x/6f/cb/c8/6fcbc8a4e963443aa2b3d3c2dd714268.jpg" width="260" height="360">
+        </a>
+        <br>
+        <h3>2)DELICIOUS FOOD CAMPUS</h3>
+        
+        <a href="deliciousfinal.html"> <img src="https://www.decolore.net/wp-content/uploads/2019/09/food-logo-templates-cover.png" width="300" height="360">
+        </a>
+        <br>
+        <h3>3)___EAT ZONE
+            <br>
+            fast foods and biryanis.
+        </h3>
+        
+        <a href="eatzonefinal.html"> <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/qbhswm8p2cplmg6hk2oo" width="360" height="460"></a>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url('https://static.vecteezy.com/system/resources/previews/017/607/403/non_2x/blur-abstract-image-with-shining-lights-green-bokeh-background-vector.jpg');
+            background-repeat: no-repeat;
+            background-attachment: fixed; 
+            background-size: 100% 100%;
+        }
+
+        .topnav {
+            overflow: hidden;
+            background-color: #e9e9e9;
+        }
+
+        .topnav a {
+            float: left;
+            display: block;
+            color: black;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .topnav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        .topnav a.active {
+            background-color: #ff0000;
+            color: white;
+        }
+
+        .topnav .search-container {
+            float: right;
+        }
+
+        .topnav input[type=text] {
+            padding: 6px;
+            margin-top: 8px;
+            font-size: 17px;
+            border: none;
+        }
+
+        .topnav .search-container button {
+            float: right;
+            padding: 6px 10px;
+            margin-top: 8px;
+            margin-right: 16px;
+            background: #ddd;
+            font-size: 17px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .topnav .search-container button:hover {
+            background: #ccc;
+        }
+
+        .header {
+            overflow: hidden;
+            background-color: #47f9fff5;
+            padding: 20px 10px;
+        }
+        
+
+        .header a {
+            float: left;
+            color: black;
+            text-align: center;
+            padding: 12px;
+            text-decoration: none;
+            font-size: 18px; 
+            line-height: 25px;
+            border-radius: 4px;
+        }
+
+        .header a.logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 600px) {
+            .topnav .search-container {
+                float: none;
+            }
+
+            .topnav a, .topnav input[type=text], .topnav .search-container button {
+                float: none;
+                display: block;
+                text-align: left;
+                width: 100%;
+                margin: 0;
+                padding: 14px;
+            }
+
+            .topnav input[type=text] {
+                border: 1px solid #ccc;  
+            }
+        }
+
+        .center {
+            text-align: center;
+            color: rgb(0, 0, 0);
+            font-size: 300%;
+        }
+
+        .slideshow {
+            position: relative;
+            width: 500px;  /* Adjust slideshow width */
+            height: 400px;  /* Adjust slideshow height */
+            margin-left: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .slideshow img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation: slideShow 12s infinite;
+        }
+
+        /* Control the display timing of each image */
+        .slideshow img:nth-child(1) { animation-delay: 0s; }
+        .slideshow img:nth-child(2) { animation-delay: 4s; }
+        .slideshow img:nth-child(3) { animation-delay: 8s; }
+
+        /* Keyframe Animation */
+        @keyframes slideShow {
+            0% { opacity: 0; }
+            10% { opacity: 1; }
+            30% { opacity: 1; }
+            40% { opacity: 0; }
+            100% { opacity: 0; }
+        }
+        .container {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 50px; /* Space between items */
+      }
+      
+        h1 {text-align: center;
+        font-size: 400%;}
+        h1 {text-align: center;
+        font-size: 400%;}
+      .topnav a.bactive {
+          background-color: #b000eb;
+          color: white;
+      }
+      .topnav a.dactive {
+        background-color: #ffbc2c;
+        color: white;
+    }
+    .topnav a.nactive {
+      background-color: #0095eb;
+      color: white;
+  }
+  .center-image {
+    width: 320px;
+    height: 320px;
+    border-radius: 40px;
+}
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="#default" class="logo"><img src="logo1.jpg" width="80" height="80"> </a>
+        <div class="topnav">
+            <a class="active" href="#home">Home</a>
+            <a class="dactive" href="about.html">About</a>
+            <a class="nactive" href="contactus.html">Contact</a>
+            <div class="search-container">
+                <form action="/action_page.php">
+                    <input type="text" placeholder="Search.." name="search">
+                    <button type="submit"><i class="fa fa-search"></i></button>
+                
+                </form>
+  
+            </div>
+            <a class="bactive"href="login.html">login</a>
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 20px;">
+        <!-- Video -->
+        <div class="right">
+            <video width="520" height="380" controls>
+                <source src="intro1.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div>
+            <img src="logo1.jpg" class="center-image" alt="Placeholder Image">
+        </div>
+        
+
+        <!-- Slideshow -->
+        <div class="slideshow">
+            <img src="https://c4.wallpaperflare.com/wallpaper/97/355/812/food-india-indian-wallpaper-preview.jpg">
+            <img src="https://images7.alphacoders.com/368/368875.jpg">
+            <img src="https://wallpapercave.com/wp/wp3108352.jpg">
+            <img src="https://images.cnbctv18.com/uploads/2024/08/ultraprocessed-junk-food-1-2024-08-e0112e1e34e5aad8f36f54688d22938d.jpg">
+            <img src="https://w0.peakpx.com/wallpaper/805/956/HD-wallpaper-food-delicious-food-food-holidays-indian-indian-food-pav-bhaji-spicy-food-street-food-thumbnail.jpg">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9iaQr7PYT_Ge3c5ON9dD3Jlqua7T3aJSl8w&s">
+        </div>
+    </div>
+    <div>
+     <h1 style="color:rgb(255, 0, 208);">Here are some restaurants</h1>
+    </div>
+    <section><div class="container">
+      <div class="card">
+        
+        <h3>1)AUNTY BIRYANI</h3>
+        <a href="aunty.html"> 
+            <img src="https://i.pinimg.com/736x/6f/cb/c8/6fcbc8a4e963443aa2b3d3c2dd714268.jpg" width="260" height="360">
+        </a>
+      </div>
+      <div class="card">
+        <h3>2)DELICIOUS FOOD CAMPUS</h3>
+        <a href="del.html"> <img src="https://www.decolore.net/wp-content/uploads/2019/09/food-logo-templates-cover.png" width="300" height="360">
+        </a>
+      </div>
+      <div class="card">
+        <h3>3)___EAT ZONE
+            <br>
+            fast foods and biryanis.
+        </h3>
+        <a href="eat.html"> <img src="https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_300,q_100,fl_lossy,dpr_2.0,c_fit,f_auto,h_300/qbhswm8p2cplmg6hk2oo" width="360" height="330"></a>
+      </div>
+      </div>
+    </section>
+
+</body>
+</html>
